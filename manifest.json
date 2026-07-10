@@ -1,7 +1,5 @@
-{
-  "name": "GoalGrid",
-  "short_name": "Todo List",
-  "start_url": ".",
+{  "short_name": "Todo List",
+  "start_url": "GoalGrid",
   "display": "standalone",
   "background_color":"#87ceeb",
   "theme_color": "#3b82f6",
