@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GoalGrid — Todo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="todo.css">
+<link rel="manifest" href="manifest.json">
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="header-text">
+      <p class="eyebrow" id="dateLabel">Loading date…</p>
+      <h1>Today's <em>focus</em></h1>
+    </div>
+    <div class="ring-wrap">
+      <svg width="72" height="72" viewBox="0 0 72 72">
+        <circle class="ring-track" cx="36" cy="36" r="30"></circle>
+        <circle class="ring-fill" id="ringFill" cx="36" cy="36" r="30"
+                stroke-dasharray="188.5" stroke-dashoffset="188.5"></circle>
+      </svg>
+      <div class="ring-label" id="ringLabel">0/0</div>
+    </div>
+  </header>
+
+  <div class="composer" id="composer">
+    <input type="text" id="taskInput" placeholder="Add a task and press enter…" autocomplete="off" maxlength="120" />
+    <button type="button" id="addBtn">Add</button>
+  </div>
+
+  <div class="filters" id="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="active">Active</button>
+    <button data-filter="done">Done</button>
+  </div>
+
+  <ul class="list" id="list"></ul>
+
+  <div class="empty" id="emptyState" style="display:none;">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1f2d27" stroke-width="1.4">
+      <path d="M9 11l3 3L22 4" />
+      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+    </svg>
+    <p id="emptyMessage">Nothing here yet. Add your first task.</p>
+  </div>
+
+  <div class="footer-row">
+    <span id="countLabel">0 tasks</span>
+    <button id="clearDone" type="button">Clear completed</button>
+  </div>
+
+</div>
+<script src="todo.js"></script>
+</head>
+</body>
+</html>
